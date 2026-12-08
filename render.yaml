@@ -1,0 +1,15 @@
+# Render Blueprint: Dashboard -> New -> Blueprint -> bu depoyu sec -> Apply
+services:
+  - type: web
+    name: yemek-alerjen-api
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /saglik
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: MOTOR
+        value: onnx

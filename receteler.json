@@ -1,0 +1,574 @@
+{
+ "_aciklama": "Recete/alerjen veritabani. Alerjenler goruntuden degil, 'icerik' listesindeki malzemelerin 'malzeme_alerjen' tablosuyla eslestirilmesinden turetilir. 'icerik' kaynaklarin cogunda ortak olan malzemelerdir; yalnizca bazi tariflerde gecen malzemelerin alerjenleri 'olasi_alerjenler'e, nedeni 'notlar'a yazilir. Her yemek icin en az 2 kaynak incelendi (2026-12-04). 'hazirlanis' adimlari kaynaklardan ozetlenmis, kendi cumlelerimizle yazilmistir.",
+ "uyari": "İçerik ve alerjen bilgisi internetteki reçetelerden türetilmiş bilgilendirmedir; yemekhanede sunulan yemeğin kesin içeriği değildir ve 'alerjen içermez' güvencesi vermez. Alerjiniz varsa yemekhane personeline danışınız.",
+ "alerjen_listesi_kaynagi": "Türk Gıda Kodeksi Gıda Etiketleme ve Tüketicileri Bilgilendirme Yönetmeliği, Ek-1 (alerjen grupları) - raporda tam künye ile verilecek",
+ "alerjen_gruplari": {
+  "gluten": "Gluten içeren tahıllar",
+  "kabuklu": "Kabuklular",
+  "yumurta": "Yumurta",
+  "balik": "Balık",
+  "yer_fistigi": "Yer fıstığı",
+  "soya": "Soya",
+  "sut": "Süt ve süt ürünleri (laktoz dahil)",
+  "sert_kabuklu": "Sert kabuklu meyveler",
+  "kereviz": "Kereviz",
+  "hardal": "Hardal",
+  "susam": "Susam",
+  "sulfit": "Kükürt dioksit ve sülfitler",
+  "aci_bakla": "Acı bakla (lupin)",
+  "yumusakca": "Yumuşakçalar"
+ },
+ "malzeme_alerjen": {
+  "un": [
+   "gluten"
+  ],
+  "buğday unu": [
+   "gluten"
+  ],
+  "irmik": [
+   "gluten"
+  ],
+  "bulgur": [
+   "gluten"
+  ],
+  "pilavlık bulgur": [
+   "gluten"
+  ],
+  "köftelik bulgur": [
+   "gluten"
+  ],
+  "şehriye": [
+   "gluten"
+  ],
+  "arpa şehriye": [
+   "gluten"
+  ],
+  "tel şehriye": [
+   "gluten"
+  ],
+  "makarna": [
+   "gluten"
+  ],
+  "galeta unu": [
+   "gluten"
+  ],
+  "ekmek içi": [
+   "gluten"
+  ],
+  "yufka": [
+   "gluten"
+  ],
+  "baklavalık yufka": [
+   "gluten"
+  ],
+  "lavaş": [
+   "gluten"
+  ],
+  "süt": [
+   "sut"
+  ],
+  "tereyağı": [
+   "sut"
+  ],
+  "yoğurt": [
+   "sut"
+  ],
+  "peynir": [
+   "sut"
+  ],
+  "kaşar": [
+   "sut"
+  ],
+  "kaşar peyniri": [
+   "sut"
+  ],
+  "krema": [
+   "sut"
+  ],
+  "yumurta": [
+   "yumurta"
+  ],
+  "ceviz": [
+   "sert_kabuklu"
+  ],
+  "fındık": [
+   "sert_kabuklu"
+  ],
+  "antep fıstığı": [
+   "sert_kabuklu"
+  ],
+  "badem": [
+   "sert_kabuklu"
+  ],
+  "yer fıstığı": [
+   "yer_fistigi"
+  ],
+  "soya": [
+   "soya"
+  ],
+  "soya sosu": [
+   "soya",
+   "gluten"
+  ],
+  "kereviz": [
+   "kereviz"
+  ],
+  "hardal": [
+   "hardal"
+  ],
+  "susam": [
+   "susam"
+  ],
+  "tahin": [
+   "susam"
+  ],
+  "nar ekşisi": [
+   "sulfit"
+  ],
+  "balzamik sirke": [
+   "sulfit"
+  ],
+  "sirke": [
+   "sulfit"
+  ],
+  "süt tozu": [
+   "sut"
+  ]
+ },
+ "yemekler": {
+  "lahmacun": {
+   "aciklama": "İnce açılmış hamurun üzerine kıymalı, sebzeli iç harç sürülerek yüksek ısıda pişirilen Güneydoğu Anadolu yemeği.",
+   "icerik": [
+    "un",
+    "su",
+    "tuz",
+    "maya",
+    "kıyma",
+    "soğan",
+    "domates",
+    "yeşil biber",
+    "kapya biber",
+    "maydanoz",
+    "sarımsak",
+    "biber salçası",
+    "pul biber",
+    "karabiber"
+   ],
+   "hazirlanis": [
+    "Un, su, tuz (ve mayalı tariflerde maya) yoğrulup sert bir hamur yapılır, dinlendirilir.",
+    "Kıyma; ince doğranmış soğan, domates, biberler, maydanoz, sarımsak, salça ve baharatlarla yoğrulur.",
+    "Hamur bezelere ayrılıp çok ince açılır, iç harç ince bir kat halinde sürülür.",
+    "Çok sıcak fırında (ya da tavada) kenarları kızarana kadar kısa sürede pişirilir."
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yemek.com - Evde Taş Fırın Lezzetinde: Lahmacun",
+     "url": "https://yemek.com/tarif/lahmacun/"
+    },
+    {
+     "ad": "NTV - Evde lahmacun nasıl yapılır?",
+     "url": "https://www.ntv.com.tr/yasam/evde-lahmacun-nasil-yapilir-lahmacun-tarifi,1ZIoYE90Iku8cZA9WeMgKA"
+    },
+    {
+     "ad": "Arçelik Mucize Lezzetler - Lahmacun Tarifi",
+     "url": "https://www.arcelik.com.tr/blog/lahmacun-tarifi"
+    }
+   ],
+   "olasi_alerjenler": [],
+   "notlar": "Hamurdaki un nedeniyle gluten içerir. Bazı yörelerde soğan yerine sarımsak kullanılır; kaynaklarda alerjen farkı bulunmadı. Lahmacun genellikle limon ve yeşillikle servis edilir."
+  },
+  "kofte_pure": {
+   "aciklama": "Kıyma, soğan, yumurta ve galeta unuyla yoğrulan ızgara/fırın köfte; yanında sütlü, tereyağlı patates püresi.",
+   "icerik": [
+    "kıyma",
+    "soğan",
+    "sarımsak",
+    "yumurta",
+    "galeta unu",
+    "tuz",
+    "karabiber",
+    "kimyon",
+    "patates",
+    "süt",
+    "tereyağı"
+   ],
+   "hazirlanis": [
+    "Kıyma; rendelenmiş soğan, sarımsak, yumurta, galeta unu ve baharatlarla iyice yoğrulur, dinlendirilir.",
+    "Harçtan köfteler şekillendirilip ızgarada, tavada ya da fırında pişirilir.",
+    "Patatesler haşlanır, sıcakken ezilir; ılık süt ve tereyağı eklenip pürüzsüz olana kadar çırpılır.",
+    "Köfteler püre ile birlikte servis edilir."
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yemek.com - Patates Püreli Köfte Tarifi",
+     "url": "https://yemek.com/tarif/patates-pureli-kofte"
+    },
+    {
+     "ad": "Arçelik Mucize Lezzetler - Patates Püreli Köfte Tarifi",
+     "url": "https://www.arcelik.com.tr/blog/patates-pureli-kofte-tarifi"
+    },
+    {
+     "ad": "Yemek.com - Püreli Köfte Tarifi",
+     "url": "https://yemek.com/tarif/pureli-kofte/"
+    }
+   ],
+   "olasi_alerjenler": [],
+   "notlar": "Galeta unu yerine bayat ekmek içi kullanan tarifler de vardır (yine gluten). Bazı fırın tariflerinde üzerine kaşar peyniri eklenir (süt - zaten listede)."
+  },
+  "tavuk_pure": {
+   "aciklama": "Yoğurt ve baharatla marine edilip ızgarada pişirilen tavuk; yanında patates püresi.",
+   "icerik": [
+    "tavuk but",
+    "yoğurt",
+    "sıvı yağ",
+    "domates salçası",
+    "karabiber",
+    "pul biber",
+    "tuz",
+    "patates",
+    "süt",
+    "tereyağı"
+   ],
+   "hazirlanis": [
+    "Tavuk etleri yoğurt, az salça, sıvı yağ ve baharatlarla karıştırılıp en az 30 dakika marine edilir.",
+    "Döküm ızgara tavada veya fırında her iki yüzü kızarana kadar pişirilir.",
+    "Patatesler haşlanıp ezilir; süt ve tereyağı ile püre yapılır.",
+    "Izgara tavuk püre ile birlikte servis edilir."
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yemek.com - Izgara Tadında Tavada Tavuk",
+     "url": "https://yemek.com/tarif/izgara-tadinda-tavada-tavuk/"
+    },
+    {
+     "ad": "Yemek.com - Fırında Izgara Tavuk",
+     "url": "https://yemek.com/tarif/firinda-izgara-tavuk/"
+    },
+    {
+     "ad": "Yemek.com - Patates Püresi Eşliğinde Tavuk Baget",
+     "url": "https://yemek.com/tarif/patates-puresi-esliginde-tavuk-baget/"
+    }
+   ],
+   "olasi_alerjenler": [],
+   "notlar": "Marinasyondaki yoğurt ve püredeki süt/tereyağı nedeniyle süt ürünü içerir. Hazır baharat karışımı kullanılırsa etiketine bakılmalıdır."
+  },
+  "pilav": {
+   "aciklama": "Tereyağında kavrulan şehriye ve pirinçle hazırlanan, tane tane klasik pirinç pilavı.",
+   "icerik": [
+    "pirinç",
+    "şehriye",
+    "tereyağı",
+    "sıvı yağ",
+    "tuz",
+    "su"
+   ],
+   "hazirlanis": [
+    "Pirinç ılık suda bekletilip nişastası gidene kadar yıkanır.",
+    "Şehriye tereyağı ve sıvı yağda pembeleşene kadar kavrulur, pirinç eklenip birkaç dakika daha kavrulur.",
+    "Sıcak su ve tuz eklenir (yaklaşık 1 ölçü pirince 1,5 ölçü su), kısık ateşte suyunu çekene kadar pişirilir.",
+    "Ocaktan alınıp kapağın altına kağıt havlu konarak 10-15 dakika demlendirilir."
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yemek.com - Şehriyeli Pirinç Pilavı",
+     "url": "https://yemek.com/tarif/sehriyeli-pirinc-pilavi/"
+    },
+    {
+     "ad": "Yemek.com - Arpa Şehriyeli Tereyağlı Pirinç Pilavı",
+     "url": "https://yemek.com/tarif/arpa-sehriyeli-tereyagli-pirinc-pilavi/"
+    },
+    {
+     "ad": "Cumhuriyet Gurme - Şehriyeli Pirinç Pilavı",
+     "url": "https://www.cumhuriyet.com.tr/gurme/anadolu-sofralarinin-beyaz-asaleti-tam-kivaminda-sehriyeli-pirinc-pilavi-2499329"
+    }
+   ],
+   "olasi_alerjenler": [],
+   "notlar": "Gluten şehriyeden gelir; şehriyesiz sade pilav gluten kaynağı içermeyebilir ama yemekhanedeki pilavın şehriyeli olup olmadığı fotoğraftan kesin anlaşılamaz. Tereyağı nedeniyle süt ürünü içerir."
+  },
+  "makarna": {
+   "aciklama": "Haşlanmış makarnanın salça, yağ ve sarımsakla hazırlanan sosla karıştırıldığı salçalı makarna.",
+   "icerik": [
+    "makarna",
+    "domates salçası",
+    "sıvı yağ",
+    "sarımsak",
+    "tuz",
+    "karabiber",
+    "pul biber",
+    "su"
+   ],
+   "hazirlanis": [
+    "Makarna bol tuzlu kaynar suda paketteki süre kadar haşlanıp süzülür (soğuk suyla yıkanmaz).",
+    "Tavada yağ ısıtılır, sarımsak ve salça kokusu çıkana kadar kavrulur, az su eklenip sos açılır.",
+    "Baharatlar eklenir, makarna sosa alınıp iyice karıştırılır."
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yemek.com - Salçalı Makarna Tarifi",
+     "url": "https://yemek.com/tarif/salcali-makarna/"
+    },
+    {
+     "ad": "Yemek.com - Domates Salçalı Makarna",
+     "url": "https://yemek.com/tarif/domates-salcali-makarna/"
+    },
+    {
+     "ad": "Yemek.com - Baharatlı Salçalı Makarna",
+     "url": "https://yemek.com/tarif/baharatli-salcali-makarna/"
+    }
+   ],
+   "olasi_alerjenler": [
+    "sut",
+    "yumurta"
+   ],
+   "notlar": "Bazı tariflerde sos tereyağıyla yapılır veya üzerine rendelenmiş peynir/krema eklenir (süt). Yumurtalı makarna çeşitleri kullanılırsa yumurta içerebilir; paket etiketine bakılmalıdır."
+  },
+  "salata": {
+   "aciklama": "Marul, mor lahana, domates, salatalık ve yeşilliklerle hazırlanan, zeytinyağı-limonlu mevsim salatası.",
+   "icerik": [
+    "marul",
+    "mor lahana",
+    "domates",
+    "salatalık",
+    "havuç",
+    "maydanoz",
+    "taze nane",
+    "zeytinyağı",
+    "limon suyu",
+    "tuz"
+   ],
+   "hazirlanis": [
+    "Yeşillikler ve sebzeler yıkanıp iyice süzülür.",
+    "Marul ve lahana ince kıyılır; domates, salatalık doğranır, havuç rendelenir.",
+    "Zeytinyağı, limon suyu ve tuz çırpılıp servisten hemen önce salataya eklenir."
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yemek.com - Mevsim Salatası",
+     "url": "https://yemek.com/tarif/mevsim-salatasi/"
+    },
+    {
+     "ad": "Yemek.com - Karışık Mevsim Salatası",
+     "url": "https://yemek.com/tarif/karisik-mevsim-salatasi/"
+    },
+    {
+     "ad": "Yemek.com - Restoran Usulü Mevsim Salatası",
+     "url": "https://yemek.com/tarif/restoran-usulu-mevsim-salatasi/"
+    }
+   ],
+   "olasi_alerjenler": [
+    "sulfit"
+   ],
+   "notlar": "Restoran usulü tariflerde sosa nar ekşisi ve balzamik sirke eklenir; bunlar sülfit içerebilir. Salatanın içeriği yemekhaneye ve mevsime göre değişir."
+  },
+  "cig_kofte": {
+   "aciklama": "İnce bulgurun isot, salça ve baharatlarla uzun süre yoğrulmasıyla yapılan etsiz çiğ köfte.",
+   "icerik": [
+    "köftelik bulgur",
+    "isot",
+    "pul biber",
+    "domates salçası",
+    "biber salçası",
+    "nar ekşisi",
+    "sarımsak",
+    "soğan",
+    "zeytinyağı",
+    "limon suyu",
+    "maydanoz",
+    "kimyon",
+    "tuz",
+    "su"
+   ],
+   "hazirlanis": [
+    "Köftelik bulgur az suyla ıslatılıp isot, pul biber ve salçalarla birlikte yoğurulmaya başlanır.",
+    "Rendelenmiş soğan, sarımsak ve baharatlar eklenir; bulgur yumuşayıp kıvam alana kadar uzun süre yoğrulur.",
+    "Zeytinyağı, nar ekşisi ve limon suyu eklenir, kuru kalırsa biraz daha nar ekşisi verilir.",
+    "Sonunda ince kıyılmış maydanoz katılır, sıkım şeklinde verilip marul ve limonla servis edilir."
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yemek.com - Etsiz Kolay Çiğ Köfte",
+     "url": "https://yemek.com/tarif/etsiz-kolay-cig-kofte/"
+    },
+    {
+     "ad": "Arçelik Mucize Lezzetler - Çiğ Köfte Tarifi",
+     "url": "https://www.arcelik.com.tr/blog/cig-kofte-tarifi"
+    },
+    {
+     "ad": "Habertürk - Çiğ köfte tarifi",
+     "url": "https://www.haberturk.com/cig-kofte-tarifi-nasil-yapilir-hbrt-2631796"
+    }
+   ],
+   "olasi_alerjenler": [],
+   "notlar": "Bulgur buğdaydan yapıldığı için gluten içerir. Nar ekşisi koruyucu olarak sülfit içerebilir. Lavaş ile dürüm yapılırsa lavaş da gluten içerir."
+  },
+  "baklava": {
+   "aciklama": "İnce baklavalık yufka katları arasına ceviz serpilip tereyağıyla fırınlanan, şerbetli geleneksel tatlı.",
+   "icerik": [
+    "baklavalık yufka",
+    "tereyağı",
+    "ceviz",
+    "şeker",
+    "su",
+    "limon suyu"
+   ],
+   "hazirlanis": [
+    "Tepsi yağlanır, yufkalar her kata eritilmiş tereyağı sürülerek dizilir.",
+    "Ortaya çekilmiş ceviz serpilir, üzerine kalan yufkalar yine yağlanarak dizilir.",
+    "Baklava dilimlenir, kalan tereyağı gezdirilip fırında altın rengi olana kadar pişirilir.",
+    "Şeker ve su kaynatılıp birkaç damla limon eklenerek şerbet yapılır; sıcak baklavaya soğuk şerbet dökülür."
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yemek.com - Cevizli Ev Yapımı Baklava",
+     "url": "https://yemek.com/tarif/cevizli-ev-yapimi-baklava/"
+    },
+    {
+     "ad": "Yemek.com - Evde Hazır Yufkadan Baklava",
+     "url": "https://yemek.com/tarif/evde-hazir-yufkadan-baklava/"
+    },
+    {
+     "ad": "Arçelik Mucize Lezzetler - Fırında Cevizli Baklava",
+     "url": "https://www.arcelik.com.tr/blog/firinda-cevizli-baklava"
+    }
+   ],
+   "olasi_alerjenler": [],
+   "notlar": "Ceviz yerine Antep fıstığı da kullanılabilir; ikisi de 'sert kabuklu meyveler' grubundadır. Yufka gluten, tereyağı süt ürünü içerir."
+  },
+  "supangle": {
+   "aciklama": "Süt, kakao, şeker, un ve nişastayla pişirilip çikolatayla zenginleştirilen yoğun kakaolu muhallebi.",
+   "icerik": [
+    "süt",
+    "şeker",
+    "kakao",
+    "un",
+    "mısır nişastası",
+    "bitter çikolata",
+    "tereyağı",
+    "hindistan cevizi"
+   ],
+   "hazirlanis": [
+    "Süt, şeker, kakao, un ve nişasta soğukken çırpılarak topaksız karıştırılır.",
+    "Orta ateşte sürekli karıştırılarak koyulaşana ve un kokusu gidene kadar pişirilir.",
+    "Ocaktan alınınca bitter çikolata ve tereyağı eklenip eriyene kadar karıştırılır.",
+    "Kaselere paylaştırılır, soğuyunca üzerine hindistan cevizi serpilip buzdolabında dinlendirilerek servis edilir."
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yemek.com - Pastane Usulü Supangle",
+     "url": "https://yemek.com/tarif/pastane-usulu-supangle/"
+    },
+    {
+     "ad": "Yemek.com - Ev Yapımı Supangle",
+     "url": "https://yemek.com/tarif/ev-yapimi-supangle-8/"
+    },
+    {
+     "ad": "Yemek.com - Yumurtasız Supangle",
+     "url": "https://yemek.com/tarif/yumurtasiz-supangle/"
+    }
+   ],
+   "olasi_alerjenler": [
+    "yumurta",
+    "soya",
+    "sert_kabuklu"
+   ],
+   "notlar": "Yemekhane fotoğraflarında supangle alüminyum kapta, üzeri hindistan cevizi serpilmiş olarak görülüyor (hindistan cevizi yönetmelikteki 'sert kabuklu meyveler' listesinde yer almaz). Bazı tariflerde yumurta sarısı kullanılır, yumurtasız tarifler de vardır. Çikolatalar sıklıkla soya lesitini içerir; bazı sunumlarda üzeri fındık/fıstıkla süslenir. Paketli hazır supangle veriliyorsa ambalajdaki alerjen bilgisine bakılmalıdır."
+  },
+  "muz": {
+   "aciklama": "Tepsiye meyve olarak konan bütün muz.",
+   "icerik": [
+    "muz"
+   ],
+   "hazirlanis": [
+    "Hazırlık gerektirmez; kabuğu soyularak tüketilir."
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Acıbadem - Lateks Alerjisi (muz ile çapraz reaksiyon)",
+     "url": "https://www.acibadem.com.tr/hastaliklar-ve-belirtiler/lateks-alerjisi/"
+    },
+    {
+     "ad": "Thermo Fisher Allergen Encyclopedia - Banana (f92)",
+     "url": "https://www.thermofisher.com/phadia/gb/en/resources/allergen-encyclopedia/f92.html"
+    },
+    {
+     "ad": "PMC - Latex-fruit syndrome derlemesi",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11278189"
+    }
+   ],
+   "olasi_alerjenler": [],
+   "notlar": "Muz, yönetmelikteki 14 alerjen grubunda yer almaz; ancak muz alerjisi ve özellikle lateks alerjisi olan kişilerde 'lateks-meyve sendromu' görülebilir (muz, kivi, avokado). Lateks alerjiniz varsa dikkat ediniz."
+  },
+  "bulgur": {
+   "aciklama": "Pilavlık bulgurun soğan, biber, domates ve salçayla kavrulup pişirildiği salçalı bulgur pilavı.",
+   "icerik": [
+    "pilavlık bulgur",
+    "soğan",
+    "yeşil biber",
+    "domates",
+    "sarımsak",
+    "domates salçası",
+    "biber salçası",
+    "tereyağı",
+    "sıvı yağ",
+    "tuz",
+    "karabiber",
+    "su"
+   ],
+   "hazirlanis": [
+    "Soğan ve biber yağda kavrulur, sarımsak ve salçalar eklenip kokusu çıkana kadar çevrilir.",
+    "Rendelenmiş/doğranmış domates eklenip birkaç dakika pişirilir.",
+    "Yıkanmış pilavlık bulgur eklenip kavrulur; sıcak su, tuz ve karabiber ilave edilir.",
+    "Kısık ateşte suyunu çekene kadar pişirilir, üzerine tereyağı eklenip 10-15 dakika demlendirilir."
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yemek.com - Bulgur Pilavı",
+     "url": "https://yemek.com/tarif/bulgur-pilavi/"
+    },
+    {
+     "ad": "Yemek.com - Domatesli Bulgur Pilavı",
+     "url": "https://yemek.com/tarif/domatesli-bulgur-pilavi/"
+    },
+    {
+     "ad": "Haber7 - Bulgur pilavı tarifi",
+     "url": "https://www.haber7.com/yasam/haber/3317496-bulgur-pilavi-tarifi-nasil-yapilir"
+    }
+   ],
+   "olasi_alerjenler": [],
+   "notlar": "Bulgur buğdaydan yapıldığı için gluten içerir. Kaynakların çoğunda tereyağı kullanılır (süt); yalnız zeytinyağıyla yapılan tarifler de vardır. Bazı tariflere tel şehriye eklenir (yine gluten). Su yerine tavuk suyu kullanılabilir."
+  },
+  "trilece": {
+   "aciklama": "Yumurtalı pandispanyanın sütlü şerbetle ıslatılıp üzerine karamel sos dökülerek soğuk servis edildiği sütlü tatlı.",
+   "icerik": [
+    "yumurta",
+    "şeker",
+    "un",
+    "kabartma tozu",
+    "vanilin",
+    "süt",
+    "krema",
+    "tereyağı"
+   ],
+   "hazirlanis": [
+    "Yumurta ve şeker iyice köpürene kadar çırpılır; un, kabartma tozu ve vanilin eklenip yavaşça karıştırılır.",
+    "Hamur fırın kabına dökülüp pandispanya kıvamında pişirilir.",
+    "Pişen kekin üzeri delinir, süt (ve bazı tariflerde krema) ile hazırlanan şerbet dökülüp kekin şerbeti çekmesi beklenir.",
+    "Şeker eritilip krema ve tereyağıyla karamel sos yapılır, soğuyan kekin üzerine yayılır; buzdolabında dinlendirilip soğuk servis edilir."
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yemek.com - Trileçe Tarifi",
+     "url": "https://yemek.com/tarif/trilece/"
+    },
+    {
+     "ad": "Yemek.com - Karamelli Trileçe Tarifi",
+     "url": "https://yemek.com/tarif/karamelli-trilece/"
+    }
+   ],
+   "olasi_alerjenler": [
+    "sert_kabuklu"
+   ],
+   "notlar": "Yemekhane fotoğraflarında trileçe küçük beyaz kasede, üzeri parlak karamel sosla görülüyor. Şerbette inek sütünün yanında keçi ve manda sütü de kullanılabiliyor. Bazı tariflerde pandispanyaya irmik (gluten), şerbete süt tozu eklenir; üzeri bazen fındık veya antep fıstığıyla süslenir. Hazır karamel sos veya krem şanti kullanılıyorsa ambalajdaki alerjen bilgisine bakılmalıdır."
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+  "model_surumu": "v4_gpu_s (2026-12-08, yolo11s, 12 yemek + diger, trilece eklendi)",
+  "imgsz": 640,
+  "max_kenar": 1600,
+  "esikler": {
+    "_aciklama": "Baslangic degerleri; val setinde kalibre edilecek. kutu_esik: kutuyu hic gosterme siniri (erkan testindeki fazla kutularin cogu 0.5 alti). tanima_esik: bunun altindaki en iyi sinif -> taninamadi. belirsiz_oran: 2. aday / 1. aday bu orandan buyukse iki aday birlikte gosterilir. aday_min: 2. adayin en dusuk skoru. kategori_esik: ust kategoriyi soylemek icin gereken en dusuk skor.",
+    "kutu_esik": 0.4,
+    "nms_iou": 0.5,
+    "max_kutu": 30,
+    "tanima_esik": 0.55,
+    "belirsiz_oran": 0.6,
+    "aday_min": 0.25,
+    "kategori_esik": 0.25
+  },
+  "kategoriler": [
+    "Ana yemek",
+    "Tatlı",
+    "Yan ürün",
+    "Yan yemek"
+  ],
+  "siniflar": {
+    "lahmacun": {
+      "ad": "Lahmacun",
+      "kategori": "Ana yemek"
+    },
+    "kofte_pure": {
+      "ad": "Köfte + patates püresi",
+      "kategori": "Ana yemek"
+    },
+    "tavuk_pure": {
+      "ad": "Izgara tavuk + patates püresi",
+      "kategori": "Ana yemek"
+    },
+    "supangle": {
+      "ad": "Supangle",
+      "kategori": "Tatlı"
+    },
+    "baklava": {
+      "ad": "Baklava",
+      "kategori": "Tatlı"
+    },
+    "salata": {
+      "ad": "Salata",
+      "kategori": "Yan ürün"
+    },
+    "cig_kofte": {
+      "ad": "Çiğ köfte",
+      "kategori": "Yan ürün"
+    },
+    "muz": {
+      "ad": "Muz",
+      "kategori": "Yan ürün"
+    },
+    "bulgur": {
+      "ad": "Bulgur pilavı",
+      "kategori": "Yan yemek"
+    },
+    "pilav": {
+      "ad": "Pirinç pilavı",
+      "kategori": "Yan yemek"
+    },
+    "makarna": {
+      "ad": "Makarna",
+      "kategori": "Yan yemek"
+    },
+    "trilece": {
+      "ad": "Trileçe",
+      "kategori": "Tatlı"
+    },
+    "diger": {
+      "ad": null,
+      "kategori": null,
+      "diger": true
+    }
+  }
+}
