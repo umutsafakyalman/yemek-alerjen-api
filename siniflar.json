@@ -1,5 +1,5 @@
 {
-  "model_surumu": "v4_gpu_s (2026-12-08, yolo11s, 12 yemek + diger, trilece eklendi)",
+  "model_surumu": "v4aug_gpu_s (2026-12-08, yolo11s, augment edilmis veri seti, 12 yemek + diger; tanima_esik 0.40 dogrulama setinde secildi)",
   "imgsz": 640,
   "max_kenar": 1600,
   "esikler": {
@@ -7,7 +7,7 @@
     "kutu_esik": 0.4,
     "nms_iou": 0.5,
     "max_kutu": 30,
-    "tanima_esik": 0.55,
+    "tanima_esik": 0.40,
     "belirsiz_oran": 0.6,
     "aday_min": 0.25,
     "kategori_esik": 0.25
